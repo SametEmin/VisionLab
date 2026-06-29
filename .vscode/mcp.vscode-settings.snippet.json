@@ -1,0 +1,11 @@
+{
+  "mcp": {
+    "servers": {
+      "cpp-video": {
+        "type": "stdio",
+        "command": "${workspaceFolder}/build/mcp_video_server",
+        "cwd": "${workspaceFolder}"
+      }
+    }
+  }
+}

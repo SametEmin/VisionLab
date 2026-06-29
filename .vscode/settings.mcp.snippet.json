@@ -1,0 +1,12 @@
+{
+  "mcp": {
+    "servers": {
+      "cpp-video": {
+        "type": "stdio",
+        "command": "/Users/sameteminozen/Desktop/cpp_model_inference/scripts/mcp_video_server_vscode.sh",
+        "args": [],
+        "cwd": "/Users/sameteminozen/Desktop/cpp_model_inference"
+      }
+    }
+  }
+}

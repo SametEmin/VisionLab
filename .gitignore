@@ -1,0 +1,36 @@
+# Build
+build/
+cmake-build-*/
+compile_commands.json
+*.o
+*.a
+*.dSYM/
+
+# Python / training
+.venv/
+venv/
+__pycache__/
+*.pyc
+runs/
+*.pt
+
+# Generated media & reports (regenerable)
+*.mp4
+pose_result.jpg
+project_report.pdf
+report_shots/
+mcp_out/
+.DS_Store
+.cache/
+
+# IDE (keep .vscode/mcp.json tracked)
+.idea/
+*.xcuserstate
+
+# Keep ONNX models under models/ for runnable checkout (not ignored)
+# models/**/*.onnx are tracked
+
+# Sample run artifacts
+21uf66tfhxrv_poses.csv
+21uf66tfhxrv_poses.json
+models/bus.jpg
