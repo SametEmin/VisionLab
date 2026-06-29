@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "cpp-video": {
-      "command": "/Users/sameteminozen/Desktop/cpp_model_inference/scripts/mcp_video_server_vscode.sh",
-      "cwd": "/Users/sameteminozen/Desktop/cpp_model_inference"
-    }
-  }
-}

@@ -5,8 +5,9 @@ compile_commands.json
 *.o
 *.a
 *.dSYM/
+.DS_Store
 
-# Python / training
+# Python / training artifacts
 .venv/
 venv/
 __pycache__/
@@ -14,23 +15,21 @@ __pycache__/
 runs/
 *.pt
 
-# Generated media & reports (regenerable)
+# Generated / local outputs (not part of source tree)
 *.mp4
 pose_result.jpg
 project_report.pdf
 report_shots/
 mcp_out/
-.DS_Store
-.cache/
-
-# IDE (keep .vscode/mcp.json tracked)
-.idea/
-*.xcuserstate
-
-# Keep ONNX models under models/ for runnable checkout (not ignored)
-# models/**/*.onnx are tracked
-
-# Sample run artifacts
 21uf66tfhxrv_poses.csv
 21uf66tfhxrv_poses.json
 models/bus.jpg
+
+# IDE (track only .vscode/mcp.json and README_MCP.md)
+.idea/
+*.xcuserstate
+
+# Optional local overrides
+.vscode/mcp.json.alt
+.vscode/*.snippet.json
+mcp_video_server.json
