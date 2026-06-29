@@ -1,4 +1,5 @@
 // MCP (Model Context Protocol) server in C++ — stdio + Content-Length framing.
+// VisionLab-fork contributions: open PRs against SametEmin/VisionLab (see docs/CONTRIBUTING_MCP.md).
 // Tools accept video file paths and produce annotated outputs (pose / hands),
 // matching the offline behavior of pose_pipeline and hand processing.
 //
