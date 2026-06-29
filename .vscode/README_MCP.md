@@ -92,3 +92,6 @@ Example arguments for pose:
 | macOS blocks binary | System Settings → Privacy; run once from Terminal |
 
 Logs from the server go to the MCP output channel / stderr, not the chat.
+
+Full guide: [docs/MCP.md](../docs/MCP.md)
+

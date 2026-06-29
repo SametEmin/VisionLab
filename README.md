@@ -59,7 +59,9 @@ Release builds use **-O3** and **LTO** when the compiler supports it.
 
 ## VS Code MCP
 
-See `.vscode/mcp.json` and `RUN_ON_MAC.md`.
+See **[docs/MCP.md](docs/MCP.md)** for tools, protocol, VS Code setup, and examples.
+
+Quick config: `.vscode/mcp.json` and `scripts/mcp_video_server_vscode.sh`.
 
 ## License / notes
 
